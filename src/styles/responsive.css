@@ -1,0 +1,14 @@
+/* Global responsive adjustments (component-specific breakpoints live next to each component) */
+@media (max-width: 760px) {
+  :root {
+    --nav-h: 64px;
+  }
+  .section-heading {
+    margin-bottom: var(--space-7);
+  }
+}
+@media (hover: none) {
+  .card--hover:hover {
+    transform: none;
+  }
+}

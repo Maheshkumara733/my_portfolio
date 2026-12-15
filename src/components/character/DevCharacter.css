@@ -1,0 +1,438 @@
+.dev-scene {
+  position: relative;
+  width: 100%;
+}
+.dev-scene__svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+/* ---------- Backdrop ---------- */
+.sc-blob {
+  fill: var(--highlight-soft);
+}
+.sc-ring {
+  fill: none;
+  stroke: var(--border);
+  stroke-dasharray: 3 9;
+  transform-origin: 258px 215px;
+  animation: spin-slow 80s linear infinite;
+}
+.sc-poster > rect:first-child {
+  fill: var(--surface);
+  stroke: var(--border);
+}
+.sc-poster__phone {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 2;
+}
+.sc-poster__line {
+  fill: var(--border-strong);
+}
+.sc-poster__accent {
+  fill: var(--highlight);
+  opacity: 0.6;
+}
+.sc-shelf__board {
+  fill: var(--char-desk-shade);
+}
+.sc-book--a {
+  fill: var(--accent);
+}
+.sc-book--b {
+  fill: var(--highlight);
+}
+.sc-book--c {
+  fill: var(--char-pants);
+}
+.sc-plant__leaf {
+  fill: var(--success);
+  opacity: 0.85;
+}
+.sc-plant__pot {
+  fill: var(--char-desk-shade);
+}
+.sc-plant {
+  transform-origin: 150px 140px;
+  animation: plant-sway 6s ease-in-out infinite;
+}
+@keyframes plant-sway {
+  50% {
+    transform: rotate(-2.5deg);
+  }
+}
+.sc-floor {
+  stroke: var(--border-strong);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+.sc-chair rect,
+.sc-chair circle {
+  fill: var(--surface-raised);
+  stroke: var(--border-strong);
+  stroke-width: 1.5;
+}
+
+/* ---------- Desk & props ---------- */
+.sc-desk__top {
+  fill: var(--char-desk);
+}
+.sc-desk__panel,
+.sc-desk__leg {
+  fill: var(--char-desk-shade);
+}
+.sc-laptop__lid {
+  fill: var(--char-laptop);
+}
+.sc-laptop__base {
+  fill: var(--char-laptop-dark);
+}
+.sc-laptop__logo {
+  fill: var(--highlight);
+}
+.sc-laptop__logo-line {
+  fill: none;
+  stroke: var(--char-laptop);
+  stroke-width: 1.3;
+  stroke-linecap: round;
+}
+.sc-mug__body {
+  fill: var(--accent);
+}
+.sc-mug__handle {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+.sc-mug__steam {
+  fill: none;
+  stroke: var(--text-muted);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  opacity: 0;
+  animation: steam 3.2s ease-in-out infinite;
+}
+.sc-mug__steam--2 {
+  animation-delay: 1.4s;
+}
+@keyframes steam {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  40% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+.sc-screen-glow {
+  fill: var(--highlight);
+  opacity: 0;
+  filter: blur(10px);
+  transition: opacity 600ms var(--ease);
+}
+.phase-work .sc-screen-glow {
+  opacity: 0.32;
+  animation: glow 2.4s ease-in-out infinite;
+}
+@keyframes glow {
+  50% {
+    opacity: 0.2;
+  }
+}
+
+.sc-code text {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  fill: var(--highlight-strong);
+  opacity: 0;
+}
+.phase-work .sc-code text {
+  animation: code-float 3.3s ease-out infinite;
+}
+@keyframes code-float {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-70px);
+  }
+}
+
+/* ---------- Character colours ---------- */
+.char {
+  cursor: pointer;
+  outline: none;
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.45, 0.05, 0.55, 0.95);
+}
+.char:focus-visible .char__shadow {
+  fill: var(--highlight);
+  opacity: 0.5;
+}
+.char__shadow {
+  fill: var(--char-floor);
+}
+.is-seated .char__shadow {
+  opacity: 0;
+}
+.c-skin {
+  fill: var(--char-skin);
+}
+.c-skin-shade {
+  fill: var(--char-skin-shade);
+}
+.c-hair {
+  fill: var(--char-hair);
+}
+.c-shirt {
+  fill: var(--char-shirt);
+}
+.c-shirt-shade {
+  fill: var(--char-shirt-shade);
+}
+.c-chest-dot {
+  fill: var(--highlight);
+}
+.c-pants {
+  fill: var(--char-pants);
+}
+.c-shoe {
+  fill: var(--char-shoe);
+}
+.c-sleeve {
+  fill: none;
+  stroke: var(--char-shirt);
+  stroke-width: 12;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.c-pupil {
+  fill: var(--char-hair);
+}
+.c-cheek {
+  fill: #d9826a;
+  opacity: 0.28;
+}
+.c-glasses {
+  fill: none;
+  stroke: var(--char-hair);
+  stroke-width: 1.8;
+}
+.c-brow,
+.c-mouth {
+  fill: none;
+  stroke: var(--char-hair);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+/* ---------- Poses ---------- */
+.char__legs-seated,
+.char__arms-work {
+  display: none;
+}
+.is-seated .char__legs-standing,
+.is-seated .char__arm {
+  display: none;
+}
+.is-seated .char__legs-seated,
+.is-seated .char__arms-work {
+  display: inline;
+}
+
+/* everything that rotates pivots from its top (hip / shoulder) */
+.char__leg,
+.char__arm,
+.char__work-arm {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+}
+
+/* breathing */
+.char__torso {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: breathe 3.6s ease-in-out infinite;
+}
+@keyframes breathe {
+  50% {
+    transform: scale(1.018, 1.025);
+  }
+}
+
+/* blinking */
+.char__eyes {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: blink 4.8s infinite;
+}
+@keyframes blink {
+  0%,
+  92%,
+  100% {
+    transform: scaleY(1);
+  }
+  95% {
+    transform: scaleY(0.1);
+  }
+}
+
+/* idle: gentle sway of arms */
+.phase-idle .char__arm--l {
+  animation: arm-idle 3.6s ease-in-out infinite;
+}
+.phase-idle .char__arm--r {
+  animation: arm-idle 3.6s ease-in-out infinite reverse;
+}
+@keyframes arm-idle {
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+/* walking */
+.phase-walk .char__leg--l {
+  animation: leg-swing 0.62s ease-in-out infinite;
+}
+.phase-walk .char__leg--r {
+  animation: leg-swing 0.62s ease-in-out infinite reverse;
+}
+.phase-walk .char__arm--l {
+  animation: arm-swing 0.62s ease-in-out infinite reverse;
+}
+.phase-walk .char__arm--r {
+  animation: arm-swing 0.62s ease-in-out infinite;
+}
+.phase-walk .char__bob {
+  animation: bob 0.31s ease-in-out infinite alternate;
+}
+@keyframes leg-swing {
+  0% {
+    transform: rotate(16deg);
+  }
+  50% {
+    transform: rotate(-16deg);
+  }
+  100% {
+    transform: rotate(16deg);
+  }
+}
+@keyframes arm-swing {
+  0% {
+    transform: rotate(18deg);
+  }
+  50% {
+    transform: rotate(-18deg);
+  }
+  100% {
+    transform: rotate(18deg);
+  }
+}
+@keyframes bob {
+  to {
+    transform: translateY(-3px);
+  }
+}
+
+/* typing */
+.phase-work .char__work-arm--l {
+  animation: type 0.26s ease-in-out infinite alternate;
+}
+.phase-work .char__work-arm--r {
+  animation: type 0.26s ease-in-out infinite alternate-reverse;
+}
+@keyframes type {
+  to {
+    transform: translateY(2.5px) rotate(-1.5deg);
+  }
+}
+.phase-work .char__head {
+  /* nods along slightly while focused (applied to parent bob) */
+}
+.phase-work .char__bob {
+  animation: focus-nod 2.8s ease-in-out infinite;
+}
+@keyframes focus-nod {
+  50% {
+    transform: translateY(1.5px);
+  }
+}
+
+/* waving (click) — standing only */
+.is-waving:not(.is-seated) .char__arm--r {
+  animation: wave 0.42s ease-in-out 4 alternate !important;
+  transform: rotate(-150deg);
+}
+@keyframes wave {
+  from {
+    transform: rotate(-165deg);
+  }
+  to {
+    transform: rotate(-130deg);
+  }
+}
+.is-waving.is-seated .char__work-arm--r {
+  animation: wave-seated 0.42s ease-in-out 4 alternate !important;
+}
+@keyframes wave-seated {
+  to {
+    transform: rotate(-60deg);
+  }
+}
+
+/* speech bubble */
+.char__bubble {
+  opacity: 0;
+  transition: opacity 300ms var(--ease);
+  pointer-events: none;
+}
+.char__bubble.is-shown {
+  opacity: 1;
+}
+.char__bubble rect,
+.char__bubble path {
+  fill: var(--surface);
+  stroke: var(--border-strong);
+  stroke-width: 1;
+}
+.char__bubble path {
+  stroke: none;
+}
+.char__bubble text {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  fill: var(--text);
+}
+
+/* hint */
+.dev-scene__hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+  font-family: var(--font-ui);
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+.dev-scene__hint-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--highlight);
+  animation: pulse-dot 1.8s infinite;
+}

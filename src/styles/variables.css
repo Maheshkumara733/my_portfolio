@@ -1,0 +1,180 @@
+/* ==========================================================
+   Design tokens — Ivory & Espresso
+   All colours live here. Components only use var(--token).
+   ========================================================== */
+
+:root,
+[data-theme='light'] {
+  /* Brand */
+  --ivory: #f7f4ed;
+  --espresso: #39291f;
+  --bronze: #a17c52;
+
+  /* Surfaces */
+  --bg: #f7f4ed;
+  --bg-alt: #ede6da;
+  --surface: #fffcf6;
+  --surface-raised: #e5d9c9;
+
+  /* Accents */
+  --accent: #39291f;           /* primary buttons, key type */
+  --accent-contrast: #f7f4ed;  /* text on accent */
+  --highlight: #a17c52;        /* bronze — decorative / large text only */
+  --highlight-strong: #7f5f3b; /* bronze variant that passes AA for small text */
+  --highlight-soft: rgba(161, 124, 82, 0.14);
+
+  /* Text */
+  --text: #30251e;
+  --text-secondary: #6b6158;   /* taupe darkened slightly for AA on ivory */
+  --text-muted: #8f857a;
+
+  /* Lines */
+  --border: #ded5c7;
+  --border-strong: #c9bba6;
+
+  /* Status */
+  --success: #477a5b;
+  --error: #b85c50;
+  --warning: #d8ad67;
+
+  /* Effects */
+  --shadow-sm: 0 1px 2px rgba(57, 41, 31, 0.06), 0 1px 1px rgba(57, 41, 31, 0.04);
+  --shadow-md: 0 10px 30px -12px rgba(57, 41, 31, 0.18);
+  --shadow-lg: 0 30px 60px -24px rgba(57, 41, 31, 0.28);
+  --nav-bg: rgba(247, 244, 237, 0.78);
+  --grain-opacity: 0.35;
+
+  /* Feature panel (Espresso block with Ivory text) */
+  --panel-bg: #39291f;
+  --panel-text: #f7f4ed;
+  --panel-accent: #c6a477;
+  --panel-accent-soft: #d7bd98;
+
+  /* Character palette */
+  --char-skin: #c99a72;
+  --char-skin-shade: #b4835c;
+  --char-hair: #2a1d15;
+  --char-shirt: #39291f;
+  --char-shirt-shade: #2b1f17;
+  --char-pants: #6b5444;
+  --char-shoe: #1f1510;
+  --char-laptop: #a9a29a;
+  --char-laptop-dark: #8b847c;
+  --char-screen: #241a14;
+  --char-desk: #d9c8b2;
+  --char-desk-shade: #c4b096;
+  --char-floor: rgba(57, 41, 31, 0.08);
+
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg: #17120f;
+  --bg-alt: #211914;
+  --surface: #2b211b;
+  --surface-raised: #362a22;
+
+  --accent: #c6a477;
+  --accent-contrast: #17120f;
+  --highlight: #c6a477;
+  --highlight-strong: #d7bd98;
+  --highlight-soft: rgba(198, 164, 119, 0.14);
+
+  --text: #f7f4ed;
+  --text-secondary: #c0b2a3;
+  --text-muted: #938477;
+
+  --border: #493a30;
+  --border-strong: #5c4a3d;
+
+  --success: #79b08d;
+  --error: #d98a7e;
+  --warning: #e0bd80;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 30px -12px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 30px 60px -20px rgba(0, 0, 0, 0.65);
+  --nav-bg: rgba(23, 18, 15, 0.78);
+  --grain-opacity: 0.18;
+
+  --panel-bg: #362a22;
+  --panel-text: #f7f4ed;
+  --panel-accent: #c6a477;
+  --panel-accent-soft: #d7bd98;
+
+  --char-skin: #c99a72;
+  --char-skin-shade: #ad7f59;
+  --char-hair: #120c08;
+  --char-shirt: #c6a477;
+  --char-shirt-shade: #a88a60;
+  --char-pants: #4a3a2f;
+  --char-shoe: #0d0907;
+  --char-laptop: #6f665e;
+  --char-laptop-dark: #554d46;
+  --char-screen: #0f0b08;
+  --char-desk: #5a4535;
+  --char-desk-shade: #46362a;
+  --char-floor: rgba(0, 0, 0, 0.3);
+
+  color-scheme: dark;
+}
+
+:root {
+  /* Typography */
+  --font-display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: clamp(1.6rem, 1.2rem + 1.4vw, 2.2rem);
+  --fs-2xl: clamp(2.1rem, 1.5rem + 2.4vw, 3.2rem);
+  --fs-3xl: clamp(2.6rem, 1.7rem + 3.6vw, 4.6rem);
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --section-y: clamp(4.5rem, 3rem + 6vw, 8rem);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container: 1200px;
+  --container-narrow: 860px;
+  --nav-h: 72px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;
+  --dur: 320ms;
+  --dur-slow: 700ms;
+
+  /* Layers */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-nav: 100;
+  --z-overlay: 200;
+  --z-modal: 300;
+}

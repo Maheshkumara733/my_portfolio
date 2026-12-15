@@ -1,0 +1,201 @@
+// Project data. To add real screenshots, put images in /public/projects/ and list them in `images`,
+// e.g. images: ['/projects/coco-1.png', '/projects/coco-2.png']. The first image becomes the card cover.
+// `role` is configurable per project. `filter` controls which category filter shows the project.
+
+export const projectFilters = [
+  'All',
+  'Healthcare',
+  'E-commerce',
+  'Retail',
+  'Property',
+  'Business Management',
+];
+
+export const projects = [
+  {
+    id: 'coco-store',
+    name: 'COCO Store',
+    category: 'Property Management',
+    filter: ['Property', 'Business Management'],
+    role: 'Full Stack Developer · Built single-handedly',
+    platforms: ['Android', 'iOS'],
+    summary:
+      'Property rental management for landlords, properties, leases, rent collection, security deposits and payment tracking.',
+    description:
+      'A full-stack property management application to manage store properties, landlords, lease agreements, rent payments, security deposits and payment tracking. The system streamlines property operations and keeps centralized records across multiple store locations.',
+    features: [
+      'Landlord and property records',
+      'Lease agreement management',
+      'Rent payment and collection tracking',
+      'Security deposit management',
+      'Centralized records across store locations',
+    ],
+    tech: ['Flutter', 'Dart', 'Node.js', 'Express.js', 'PostgreSQL', 'REST APIs'],
+    icon: 'Building2',
+    accentScreen: 'ledger',
+    images: [],
+  },
+  {
+    id: 'fofo-store',
+    name: 'FOFO Store',
+    category: 'Retail / Franchise Management',
+    filter: ['Retail', 'Business Management'],
+    role: 'Full Stack Developer · Built single-handedly',
+    platforms: ['Android', 'iOS'],
+    summary:
+      'Franchise onboarding app — register, submit documents, track application status and talk to the franchise team.',
+    description:
+      'A franchise management application that streamlines the franchise onboarding process. Users can register for a franchise, submit required documents, track application status and communicate with the franchise team through a secure, user-friendly platform.',
+    features: [
+      'Franchise registration',
+      'Document submission',
+      'Application status tracking',
+      'Communication with the franchise team',
+    ],
+    tech: ['Flutter', 'Dart', 'Node.js', 'Express.js', 'PostgreSQL', 'REST APIs'],
+    icon: 'Store',
+    accentScreen: 'steps',
+    images: [],
+  },
+  {
+    id: 'pos-billing',
+    name: 'POS Billing',
+    category: 'Retail / Billing',
+    filter: ['Retail', 'Healthcare'],
+    role: 'Flutter Developer · Built the mobile app single-handedly',
+    platforms: ['Android', 'iOS'],
+    summary:
+      'Pharmacy billing with invoices, returns, inventory, batch & expiry tracking, GST invoicing and Paytm EDC payments.',
+    description:
+      'A comprehensive pharmacy management application featuring medical billing, inventory management, purchase and sales management, return processing, party management, batch and expiry tracking, and GST-enabled invoicing, with Paytm EDC payment integration.',
+    features: [
+      'Medical billing and GST-enabled invoicing',
+      'Inventory, purchase and sales management',
+      'Returns processing',
+      'Party management',
+      'Batch and expiry tracking',
+      'Paytm EDC payment integration',
+    ],
+    tech: ['Flutter', 'Dart', 'REST APIs', 'Paytm SDK'],
+    icon: 'Receipt',
+    accentScreen: 'receipt',
+    images: [],
+  },
+  {
+    id: 'remdi',
+    name: 'RemDi',
+    category: 'Healthcare / Wellness',
+    filter: ['Healthcare'],
+    role: 'Flutter Developer',
+    platforms: ['Android', 'iOS'],
+    summary:
+      'Health & nutrition app — book appointments and weekly meals, and track steps, calories, water, sleep and weight.',
+    description:
+      'A healthcare and nutrition mobile application that helps users maintain a healthy lifestyle by tracking daily habits. Users can book nutritious meals, schedule doctor appointments, enrol in wellness programs and securely access health records through ABHA integration.',
+    features: [
+      'Doctor appointment booking',
+      'Weekly meal booking',
+      'Step, calorie and water tracking',
+      'Sleep and weight tracking',
+      'Daily diary entries',
+      'Health records via ABHA integration',
+    ],
+    tech: ['Flutter', 'Dart', 'REST APIs', 'Firebase', 'ABHA'],
+    icon: 'HeartPulse',
+    accentScreen: 'rings',
+    images: [],
+  },
+  {
+    id: 'crm',
+    name: 'CRM',
+    category: 'Business Management',
+    filter: ['Business Management'],
+    role: 'Flutter Developer',
+    platforms: ['Android', 'iOS'],
+    summary: 'Customer relationship management application.',
+    description:
+      'A customer relationship management application. (Detailed feature list to be added — edit this project in src/data/projects.js.)',
+    features: [],
+    tech: ['Flutter', 'Dart', 'REST APIs'],
+    icon: 'Users',
+    accentScreen: 'list',
+    images: [],
+  },
+  {
+    id: 'zameen-square',
+    name: 'Zameen Square',
+    category: 'Real Estate / Property',
+    filter: ['Property'],
+    role: 'Flutter Developer · UI & integrations',
+    platforms: ['Android', 'iOS'],
+    summary:
+      'Real estate marketplace to explore and purchase homes and other properties.',
+    description:
+      'A property marketplace that enables users to explore and purchase homes and other properties. Built the user interface including property listings, search filters and interactive maps, along with Firebase integration and notifications.',
+    features: [
+      'Property listings',
+      'Search filters',
+      'Interactive maps',
+      'Firebase integration and notifications',
+    ],
+    tech: ['Flutter', 'Dart', 'Firebase', 'REST APIs'],
+    icon: 'MapPin',
+    accentScreen: 'map',
+    images: [],
+  },
+  {
+    id: 'adair',
+    name: 'Adair',
+    category: 'E-commerce',
+    filter: ['E-commerce'],
+    role: 'Flutter Developer',
+    platforms: ['Android', 'iOS'],
+    summary:
+      'Headless e-commerce platform with separate Admin, Driver and End-User mobile apps.',
+    description:
+      'Mobile applications for a headless e-commerce platform — an Admin app, a Driver app and an End-User shopping app.',
+    features: ['Admin application', 'Driver application', 'End-user shopping application'],
+    tech: ['Flutter', 'Dart', 'REST APIs', 'Git'],
+    icon: 'ShoppingBag',
+    accentScreen: 'grid',
+    images: [],
+  },
+  {
+    id: 'wiaazard',
+    name: 'Wiaazard',
+    category: 'E-commerce',
+    filter: ['E-commerce'],
+    role: 'Flutter Developer',
+    platforms: ['Android', 'iOS'],
+    summary: 'Product discovery and purchasing mobile application.',
+    description:
+      'A product discovery and purchasing mobile application. (Add more detail in src/data/projects.js.)',
+    features: [],
+    tech: ['Flutter', 'Dart', 'REST APIs'],
+    icon: 'Search',
+    accentScreen: 'grid',
+    images: [],
+  },
+  {
+    id: 'vew',
+    name: 'VEW',
+    category: 'Media / Project Management',
+    filter: ['Business Management'],
+    role: 'Flutter Developer · Built single-handedly',
+    platforms: ['Android', 'iOS'],
+    summary:
+      'Film post-production tracker — editing progress, editing suites and storage-disk hardware.',
+    description:
+      'A mobile application for the film industry to manage movie editing workflows, editing suites and hardware (storage disks). Producers can monitor editing progress, track project status and manage post-production resources through real-time updates.',
+    features: [
+      'Movie editing progress tracking',
+      'Editing suite management',
+      'Storage disk / hardware records',
+      'Real-time project status updates',
+    ],
+    tech: ['Flutter', 'Dart', 'REST APIs', 'Firebase', 'JSON'],
+    icon: 'Film',
+    accentScreen: 'timeline',
+    images: [],
+  },
+];

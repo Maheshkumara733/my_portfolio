@@ -1,0 +1,121 @@
+.skills {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5);
+}
+.skill-cat {
+  position: relative;
+  padding: var(--space-6);
+  overflow: hidden;
+}
+.skill-cat::after {
+  content: '';
+  position: absolute;
+  right: -60px;
+  top: -60px;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: var(--highlight-soft);
+  transform: scale(0.6);
+  opacity: 0;
+  transition: transform 600ms var(--ease), opacity 600ms var(--ease);
+}
+.skill-cat:hover::after {
+  transform: scale(1);
+  opacity: 1;
+}
+.skill-cat__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-5);
+}
+.skill-cat__icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+.skill-cat__icon svg {
+  width: 22px;
+  height: 22px;
+}
+.skill-cat__num {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+.skill-cat__title {
+  font-size: var(--fs-lg);
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.skill-cat__blurb {
+  margin-top: 0.35rem;
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+.skill-cat__list {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: var(--space-5);
+}
+.skill-chip {
+  padding: 0.45rem 0.85rem;
+  font-family: var(--font-ui);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: transform var(--dur) var(--ease), border-color var(--dur) var(--ease),
+    background-color var(--dur) var(--ease);
+}
+.skill-chip:hover {
+  transform: translateY(-2px);
+  border-color: var(--highlight);
+  background: var(--surface);
+}
+
+.skills__marquee {
+  margin-top: var(--space-8);
+  overflow: hidden;
+  border-block: 1px solid var(--border);
+  padding-block: var(--space-4);
+  mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+}
+.skills__track {
+  display: flex;
+  width: max-content;
+  gap: var(--space-7);
+  animation: marquee 40s linear infinite;
+}
+.skills__track span {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.skills__track span:nth-child(3n + 1) {
+  font-style: italic;
+  color: var(--highlight);
+}
+
+@media (max-width: 760px) {
+  .skills {
+    grid-template-columns: 1fr;
+  }
+  .skill-cat {
+    padding: var(--space-5);
+  }
+}

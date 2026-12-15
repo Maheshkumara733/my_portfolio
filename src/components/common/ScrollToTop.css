@@ -1,0 +1,24 @@
+.scroll-top {
+  position: fixed;
+  right: clamp(1rem, 3vw, 2rem);
+  bottom: clamp(1rem, 3vw, 2rem);
+  z-index: var(--z-raised); /* below the navbar so the mobile menu covers it */
+  width: 48px;
+  height: 48px;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  border-color: transparent;
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(16px);
+}
+.scroll-top.is-shown {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+.scroll-top:hover {
+  color: var(--accent-contrast);
+  border-color: transparent;
+}
