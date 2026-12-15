@@ -1,7 +1,7 @@
 import { Mail, MapPin, Phone } from 'lucide-react';
 import { personalInfo } from '../../data/personalInfo';
 import { telHref } from '../../utils/helpers';
-import { GithubIcon, LinkedinIcon } from '../common/BrandIcons';
+import { LinkedinIcon } from '../common/BrandIcons';
 import Reveal from '../common/Reveal';
 import ContactForm from './ContactForm';
 import './Contact.css';
@@ -9,8 +9,7 @@ import './Contact.css';
 const channels = [
   { label: 'Email', value: personalInfo.email, href: `mailto:${personalInfo.email}`, Icon: Mail },
   { label: 'Phone', value: personalInfo.phone, href: telHref(personalInfo.phone), Icon: Phone },
-  { label: 'LinkedIn', value: 'maheshkumara-mp', href: personalInfo.linkedin, Icon: LinkedinIcon },
-  { label: 'GitHub', value: 'View profile', href: personalInfo.github, Icon: GithubIcon },
+  { label: 'LinkedIn', value: 'maheshkumara-mp-39388819b', href: personalInfo.linkedin, Icon: LinkedinIcon },
 ];
 
 export default function ContactSection() {

@@ -15,8 +15,7 @@ export const personalInfo = {
     'I build scalable, high-performance mobile applications and digital solutions that solve real-world business problems. Experienced in Flutter, Dart, Firebase, REST APIs and backend integration.',
   email: 'maheshkumara73377@gmail.com',
   phone: '+91 7337722939',
-  linkedin: 'https://www.linkedin.com/in/maheshkumara-mp',
-  github: 'https://github.com/', // TODO: add your GitHub profile URL
+  linkedin: 'https://www.linkedin.com/in/maheshkumara-mp-39388819b',
   resumeUrl: '/resume/Maheshkumara_MP_Resume.pdf',
   location: 'Bengaluru, Karnataka, India',
   experienceYears: '4+',

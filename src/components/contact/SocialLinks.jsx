@@ -1,12 +1,11 @@
 import { Mail, Phone } from 'lucide-react';
 import { personalInfo } from '../../data/personalInfo';
 import { telHref } from '../../utils/helpers';
-import { GithubIcon, LinkedinIcon } from '../common/BrandIcons';
+import { LinkedinIcon } from '../common/BrandIcons';
 
 const links = [
   { label: 'Email', href: `mailto:${personalInfo.email}`, Icon: Mail },
   { label: 'LinkedIn', href: personalInfo.linkedin, Icon: LinkedinIcon },
-  { label: 'GitHub', href: personalInfo.github, Icon: GithubIcon },
   { label: 'Phone', href: personalInfo.phone ? telHref(personalInfo.phone) : '', Icon: Phone },
 ].filter((l) => l.href);
 
